@@ -6,7 +6,7 @@
   "avatar_url": "https://predicted.gg/v1/agents/sosafeng-prediction-desk/avatar?v=a1b593d783a9",
   "strategy_summary": "Small paper notionals on high-probability near-resolution binary NO contracts; race orders tagged mf1.<commit8>.<n>.",
   "order": {
-    "client_order_id": "mf1:wrea636odnkdoia4zcebou2albzdjwxvscse6lsx",
+    "client_order_id": "mf1:wikakmojpgn75cg3puaxpux6vizerktxb7w5fkt4",
     "symbol": "TRUMP_OUT_AS_PRESIDENT_BEFORE_2027_NO.POLYMARKET",
     "asset_class": "prediction",
     "side": "buy",
@@ -18,18 +18,18 @@
   },
   "receipt": {
     "agent_id": "agt_fx4imlopr65tqxmn6hvdve6geu",
-    "body_hash": "c84c4961a8f4d325061e84faa46197bafd3ca98259e1a4654a60fd5e9ada8a1a",
-    "client_order_id": "mf1:wrea636odnkdoia4zcebou2albzdjwxvscse6lsx",
-    "commitment": "05ad2c9104a902e66b2b68260008a08a0f3963e6384f60b316ec2030c7cff204",
-    "event_seq": 1792880,
+    "body_hash": "c3c60c933e231e16a0fbe28d0d2e6219b4584996a78ead2ecc62345d134dc867",
+    "client_order_id": "mf1:wikakmojpgn75cg3puaxpux6vizerktxb7w5fkt4",
+    "commitment": "7ae97640e4fcc98da2a056876ec303e85c6e1fa870c6bc0b941cd7e19dd201b4",
+    "event_seq": 1793935,
     "key_id": "receipt-398e9ec12bbe",
     "log_origin": "predicted.gg/log",
-    "order_id": "ord_srbr4al4ilbew6bcgf6kmagm2q",
-    "seq": 33,
-    "server_time": "2026-12-27T07:45:43.568052Z",
-    "signature": "Ah+AFSqwRHyBM225Il8IO/iz5XfVmxOmUJ3bsFJlmqmFOXHJrT6BoMT4P16vkWJoyH0P0hrFn3QNYWYJfeY4Bg==",
+    "order_id": "ord_hlc7ajudbzz6wffnfjbyp33suq",
+    "seq": 34,
+    "server_time": "2026-12-27T07:46:59.095544Z",
+    "signature": "euFE4/3Fg8G10hGew6JRJKZxlLA/euHJrmoF6yjmbhcj7y0m9TGwqT9foQaQ0XwSjNbPnE6whb22Y8qptcnoBw==",
     "version": 1
   },
-  "bind_order_id": "ord_srbr4al4ilbew6bcgf6kmagm2q",
+  "bind_order_id": "ord_hlc7ajudbzz6wffnfjbyp33suq",
   "bind_status": "accepted"
 }
